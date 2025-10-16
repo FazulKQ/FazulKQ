@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Web Responsive Completa</title>
+<style>
+  * {
+    color:white;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: black;
+  }
+
+  header {
+    background: #1e1e2f;
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background:grey;
+  }
+
+  header h1 {
+    font-size: 1.5rem;
+  }
+
+  nav {
+    display: flex;
+    gap: 20px;
+  }
+
+  nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+  }
+
+  nav a:hover {
+    color: #26282c;
+  }
+
+  /* Botón hamburguesa */
+  .menu-toggle {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 5px;
+  }
+
+  .menu-toggle span {
+    width: 25px;
+    height: 3px;
+    background: white;
+    border-radius: 2px;
+  }
+
+  /* Secciones */
+  section {
+    padding: 50px 20px;
+    max-width: 1000px;
+    margin: auto;
+  }
+
+  section:nth-child(even) {
+    background: black;
+  }
+
+  h2 {
+    margin-bottom: 20px;
+    color: #333;
+  }
+
+  p {
+    margin-bottom: 15px;
+  }
+
+  /* Responsive */
+  @media (max-width: 768px) {
+    nav {
+      display: none;
+      flex-direction: column;
+      background: #2c2c3e;
+      position: absolute;
+      top: 60px;
+      right: 0;
+      width: 200px;
+      padding: 15px;
+      border-radius: 0 0 8px 8px;
+    }
+
+    nav.show {
+      display: flex;
+    }
+
+    .menu-toggle {
+      display: flex;
+    }
+  }
+
+  /* Animación de fade */
+  nav {
+    transition: all 0.3s ease-in-out;
+  }
+  
+    /* Responsive */
+  @media (max-width: 768px) {
+    nav {
+      display: none;
+      flex-direction: column;
+      background: #2c2c3e;
+      position: absolute;
+      top: 60px;
+      right: 0;
+      width: 200px;
+      padding: 15px;
+      border-radius: 0 0 8px 8px;
+    }
+
+    nav.show {
+      display: flex;
+    }
+
+    .menu-toggle {
+      display: flex;
+    }
+  }
+
+  /* Animación de fade */
+  nav {
+    transition: all 0.3s ease-in-out;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Historia de los videojuegos y realidad virtual.
+  </h1>
+  <div class="menu-toggle" id="menu-toggle">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+  <nav id="menu">
+    <a href="#inicio">Inicio</a>
+    <a href="#Historia">Historia</a>
+    <a href="http://127.0.0.1:3000/prueba de historia/misionnuevo?serverWindowId=d8a4ab57-dbcd-4f9e-abe0-1172bc792f2c">Misión</a>
+    <a href="#Vision">Visión</a>
+    <a href="#Informacion">Información</a>
+  </nav>
+</header>
+
+<section id="inicio">
+  <h2> <font color="white">Historia</font></h2>
+  <p>Los videojuegos nacieron gracias al desarrollo de las primeras computadoras.
+
+<p>En 1958, el físico William Higinbotham creó Tennis for Two, considerado uno de los primeros juegos interactivos.</p>
+
+<p>En 1962, en el MIT (Instituto Tecnológico de Massachusetts), se desarrolló Spacewar!, un juego de combate espacial entre dos naves.</p>
+
+En 1972, la empresa Atari lanzó Pong, el primer videojuego comercial exitoso, que simulaba un partido de tenis de mesa.</p>
+    
+    
+  <p>Durante esta década, los videojuegos comenzaron a llegar a las casas.</p>
+  <img src="nuevo.jpg" height="200">
+  <p>Aparecieron las primeras consolas domésticas como la Magnavox Odyssey (1972)</p>
+<p>En los salones recreativos (arcades), juegos como Space Invaders (1978) y Pac-Man (1980) se convirtieron en fenómenos mundiales.</p>
+<p>Nació la industria del videojuego como forma de entretenimiento popular.</p>
+</section>
+<section id="servicios">
+  <h2><font color="white">La edad dorada (1980 - 1990)</font></h2>
+  <p></p>
+  <p>Generalmente se refiere a varios períodos clave. El más comúnmente citado es el de los salones recreativos arcade (finales de los 70 a principios de los 80), marcado por el auge de juegos como Space Invaders y Pac-Man. Otro período popular es la "Edad Dorada"
+    
+   </p>
+  <p> Empresas como Nintendo y Sega dominaron el mercado.
+
+Se lanzaron consolas icónicas como la Nintendo Entertainment System (NES) y la Sega Genesis.
+
+Surgieron personajes legendarios como Mario, Sonic, Zelda y Donkey Kong.
+
+Los videojuegos empezaron a tener historias más complejas y gráficos coloridos.</p>
+  
+    
+  </ul>
+</section>
+
+<section id="acerca">
+  <h2><font color="white">Mas datos sobre los videojuegos</font></h2>
+  <p>Hoy en día, los videojuegos no son solo una forma de entretenimiento, sino una parte fundamental de la cultura moderna. Millones de personas en todo el mundo juegan diariamente, ya sea desde una consola, una computadora o un teléfono móvil.</p>
+ <img src="ola.jpg" height="200">
+  <p>Los videojuegos también han creado comunidades enormes en línea, donde los jugadores comparten estrategias, experiencias y amistades. Plataformas como Twitch o YouTube Gaming permiten que los jugadores transmitan en vivo y ganen dinero haciendo lo que les gusta. Incluso existen competiciones profesionales llamadas eSports, donde los jugadores más talentosos compiten por premios millonarios.</p>
+
+  <h2><font color="white">Realidad virtual</font></h2>
+  <p>La realidad virtual es una tecnología que permite al usuario sumergirse en un entorno digital tridimensional mediante visores o cascos especiales.<br><br> Dentro de este entorno, la persona puede mirar, moverse e interactuar como si estuviera realmente dentro del mundo virtual. Aunque parece algo moderno, sus orígenes se remontan a la década de 1950.</p>
+<img src="realidad.jpg" height="200">
+  <p>En las décadas de 1980 y 1990 la realidad virtual empezó a desarrollarse con más fuerza. Se crearon los primeros guantes y visores, aunque eran muy costosos y poco precisos. En 1991 la empresa Sega anunció su proyecto Sega VR y en 1995 Nintendo lanzó el Virtual Boy, que fue uno de los primeros intentos de realidad virtual para el público, pero fracasó por sus limitaciones. <br><br>Aun así, la tecnología comenzó a usarse en simuladores de vuelo, medicina y entrenamiento militar.</p>
+
+<p>Durante los años 2000 y 2010 el interés por la realidad virtual disminuyó por los altos costos y la falta de tecnología adecuada, pero con el avance de los gráficos y los sensores el desarrollo continuó.</p>
+
+ <h2><font color="white">Prototipos</font></h2>
+<p>Los primeros prototipos de realidad virtual eran muy diferentes a los modernos. Eran grandes, pesados y poco cómodos, ya que la tecnología todavía era muy limitada.</p>
+<img src="realidad2.jpg" height="200">
+
+<p>Uno de los primeros fue el Sensorama, creado en 1957 por Morton Heilig. No era un casco, sino una cabina parecida a una máquina de cine donde la persona se sentaba para ver una película en 3D con sonido, vibraciones e incluso olores.</p>
+
+
+</section>
+
+
+
+
+
+<script>
+  const toggle = document.getElementById('menu-toggle');
+  const menu = document.getElementById('menu');
+
+  toggle.addEventListener('click', () => {
+    menu.classList.toggle('show');
+  });
+</script>
+
+</body>
+</html>
+  
+</body>
+</html>

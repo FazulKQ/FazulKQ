@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Web Responsive Completa</title>
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+    background: rgb(0, 0, 0);
+  }
+
+  header {
+    background: grey;
+    color: rgb(255, 255, 255);
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+
+  header h1 {
+    font-size: 1.5rem;
+    
+  }
+
+  nav {
+    display: flex;
+    gap: 20px;
+  }
+
+  nav a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+    
+  }
+
+  nav a:hover {
+    color: #000000;
+  }
+
+  /* Botón hamburguesa */
+  .menu-toggle {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 5px;
+    
+  }
+
+  .menu-toggle span {
+    width: 25px;
+    height: 3px;
+    background: rgb(255, 255, 255);
+    border-radius: 2px;
+    color: white;
+  }
+
+  /* Secciones */
+  section {
+    padding: 50px 20px;
+    max-width: 1000px;
+    margin: auto;
+    color: white;
+    background: rgb(0, 0, 0);
+  }
+
+  section:nth-child(even) {
+    background: rgb(0, 0, 0);
+  }
+
+  h2 {
+    margin-bottom: 20px;
+    color: #d4d4d4;
+    
+  }
+
+  p {
+    margin-bottom: 15px;
+    
+  }
+
+  /* Responsive */
+  @media (max-width: 768px) {
+    nav {
+      display: none;
+      flex-direction: column;
+      background: #2c2c3e;
+      position: absolute;
+      top: 60px;
+      right: 0;
+      width: 200px;
+      padding: 15px;
+      border-radius: 0 0 8px 8px;
+    }
+
+    nav.show {
+      display: flex;
+    }
+
+    .menu-toggle {
+      display: flex;
+    }
+  }
+
+  /* Animación de fade */
+  nav {
+    transition: all 0.3s ease-in-out;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Vision</h1>
+  <div class="menu-toggle" id="menu-toggle">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+  <nav id="menu">
+    <a href="#inicio">Inicio</a>
+    <a href="http://127.0.0.1:3000/prueba de historia/index.html?serverWindowId=3d4eca56-3e8b-40b2-9d86-b2d472876bed">Historia</a>
+    <a href="http://127.0.0.1:3000/prueba de historia/misionnuevo?serverWindowId=9bfff46f-8c18-4394-9116-2e0b101123ad">Mision</a>
+    <a href="#acerca">Vision</a>
+    <a href="#contacto">Informacion</a>
+  </nav>
+</header>
+
+<section id="inicio">
+  <h2>Videojuegos.</h2>
+
+  <h2>Vision.</h2>
+  <p>La visión de los videojuegos es convertirse en una herramienta universal que combine entretenimiento, aprendizaje y desarrollo personal, transformando la manera en que las personas se comunican, se educan y se relacionan con la tecnología.</p>
+  <p>En el futuro, los videojuegos buscan ser más inclusivos, accesibles y realistas, integrando inteligencia artificial, realidad virtual y realidad aumentada para ofrecer experiencias únicas e interactivas. También aspiran a fomentar valores positivos como el trabajo en equipo, la creatividad, la empatía y la resolución de problemas, demostrando que jugar puede ser tanto una forma de diversión como de crecimiento humano.</p>
+<img src="vision.jpg" height="300">
+</section>
+
+<section id="servicios">
+  <h2></h2>
+  <p>En el futuro, los videojuegos buscan ser más inclusivos, accesibles y realistas, integrando inteligencia artificial, realidad virtual y realidad aumentada para ofrecer experiencias únicas e interactivas.</p>
+  <p>También aspiran a fomentar valores positivos como el trabajo en equipo, la creatividad, la empatía y la resolución de problemas, demostrando que jugar puede ser tanto una forma de diversión como de crecimiento humano.</p>
+
+  <img src="vision2.jpg" height="300">
+  <p>Los videojuegos no solo quieren entretener, sino también educar e inspirar. En muchas partes del mundo ya se usan para enseñar historia, matemáticas, idiomas y hasta programación. Asimismo, en el ámbito médico y psicológico, ayudan a tratar problemas de memoria, coordinación y ansiedad.</p>
+<p>En el futuro, la realidad virtual busca ser una tecnología integrada en la vida cotidiana, utilizada no solo en los videojuegos, sino también en la educación, la medicina, la arquitectura, la exploración espacial, el turismo y la comunicación.</p>
+</section>
+
+<section id="acerca">
+  <h2>Vision.</h2>
+  <h2>Realidad virtual.</h2>
+  <p>La visión de la realidad virtual es romper las barreras entre el mundo físico y el digital, creando entornos donde las personas puedan experimentar, aprender, trabajar y socializar como si realmente estuvieran presentes en otro lugar.</p>
+<img src="antiguo.jpg" height="300">
+<p>Esta tecnología también aspira a convertirse en una herramienta de inclusión, ayudando a personas con discapacidades o limitaciones físicas a experimentar el mundo de una forma más libre y completa. Asimismo, busca fortalecer la empatía, ya que al permitir “ponerse en el lugar de otro”, puede usarse para comprender diferentes realidades sociales y culturales.</p>
+<p>Con el desarrollo del metaverso y los avances en inteligencia artificial, la visión de la realidad virtual apunta a construir mundos digitales interconectados donde cada persona pueda tener su propio espacio, identidad y oportunidades dentro de un entorno compartido.</p>
+<img src="antiguo2.jpg" height="300">
+</section>
+
+<script>
+  const toggle = document.getElementById('menu-toggle');
+  const menu = document.getElementById('menu');
+
+  toggle.addEventListener('click', () => {
+    menu.classList.toggle('show');
+  });
+</script>
+
+</body>
+</html>

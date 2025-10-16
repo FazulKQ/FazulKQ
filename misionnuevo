@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Web Responsive Completa</title>
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+    background: rgb(0, 0, 0);
+  }
+
+  header {
+    background: grey;
+    color: rgb(255, 255, 255);
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+
+  header h1 {
+    font-size: 1.5rem;
+    
+  }
+
+  nav {
+    display: flex;
+    gap: 20px;
+  }
+
+  nav a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+    
+  }
+
+  nav a:hover {
+    color: #000000;
+  }
+
+  /* Botón hamburguesa */
+  .menu-toggle {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 5px;
+    
+  }
+
+  .menu-toggle span {
+    width: 25px;
+    height: 3px;
+    background: rgb(255, 255, 255);
+    border-radius: 2px;
+    color: white;
+  }
+
+  /* Secciones */
+  section {
+    padding: 50px 20px;
+    max-width: 1000px;
+    margin: auto;
+    color: white;
+    background: rgb(0, 0, 0);
+  }
+
+  section:nth-child(even) {
+    background: rgb(0, 0, 0);
+  }
+
+  h2 {
+    margin-bottom: 20px;
+    color: #d4d4d4;
+    
+  }
+
+  p {
+    margin-bottom: 15px;
+    
+  }
+
+  /* Responsive */
+  @media (max-width: 768px) {
+    nav {
+      display: none;
+      flex-direction: column;
+      background: #2c2c3e;
+      position: absolute;
+      top: 60px;
+      right: 0;
+      width: 200px;
+      padding: 15px;
+      border-radius: 0 0 8px 8px;
+    }
+
+    nav.show {
+      display: flex;
+    }
+
+    .menu-toggle {
+      display: flex;
+    }
+  }
+
+  /* Animación de fade */
+  nav {
+    transition: all 0.3s ease-in-out;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Mision</h1>
+  <div class="menu-toggle" id="menu-toggle">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+  <nav id="menu">
+    <a href="#inicio">Inicio</a>
+    <a href="http://127.0.0.1:3000/prueba de historia/index.html?serverWindowId=8559c6e1-05fe-4199-94f4-f7107e2f7301">Historia</a>
+    <a href="#acerca">Mision</a>
+    <a href="#contacto">Vision</a>
+     <a href="#informacion">Información</a>
+  </nav>
+</header>
+
+<section id="inicio">
+    <h2>videojuegos</h2>
+  <h2>Mision</h2>
+  <p>La misión de los videojuegos es proporcionar experiencias de entretenimiento interactivas, educativas y sociales, capaces de despertar emociones, desarrollar habilidades y conectar a personas de todo el mundo.
+Los videojuegos buscan combinar tecnología, arte y creatividad para ofrecer a los jugadores historias únicas, retos estimulantes y oportunidades de aprendizaje a través del juego.</p>
+  <p>Además, los videojuegos tienen como objetivo:</p>
+  <br>
+<img src="meta.jpg" height="300">
+
+</section>
+
+<section id="servicios">
+  <h2>Objetivo</h2>
+  <p>Promover la innovación tecnológica, impulsando el desarrollo de gráficos, sonido e inteligencia artificial.
+
+<p>Fomentar la colaboración y el trabajo en equipo, especialmente en juegos multijugador.</p>
+
+<p>Estimular la mente y la creatividad, ayudando a mejorar la concentración, la estrategia y la resolución de problemas.</p>
+<img src="reto.jpg" height="200">
+<p>Ofrecer espacios inclusivos y seguros, donde personas de distintas edades, culturas y géneros puedan divertirse por igual.</p>
+
+Educar y enseñar valores a través de experiencias virtuales que reflejan la realidad o imaginan nuevos mundos.</p>
+ 
+<p>En resumen, la misión de los videojuegos no solo es entretener, sino transformar la manera en que aprendemos, interactuamos y disfrutamos del tiempo libre, contribuyendo al desarrollo cultural, social y tecnológico del mundo moderno.</p>
+  <h2>Realidad virtual</h2>
+  <h2>Mision</h2>
+<p>La misión de la realidad virtual es crear experiencias inmersivas que permitan al ser humano explorar, aprender y conectarse con entornos digitales de una forma realista y segura.</p>
+<br>
+<p>Busca aprovechar la tecnología para mejorar la educación, la medicina, el entretenimiento y la comunicación, ofreciendo nuevas formas de interactuar con el mundo sin las limitaciones del espacio físico.</p>
+<img src="buen.jpg" height="200">
+<p>Además, la realidad virtual tiene como objetivo estimular la creatividad, el aprendizaje y la innovación, ayudando a las personas a vivir experiencias que antes solo eran posibles en la imaginación.</p>
+<p>También pretende acercar a las personas, facilitar la comprensión de entornos complejos y servir como herramienta para el desarrollo profesional, científico y social.</p>
+<img src="ee.jpg" height="200">
+<p>ambién pretende acercar a las personas, facilitar la comprensión de entornos complejos y servir como herramienta para el desarrollo profesional, científico y social.</p>
+<p>En resumen, su misión es unir la tecnología y la experiencia humana para transformar la manera en que vivimos, trabajamos y aprendemos dentro del mundo digital.</p>
+
+
+<script>
+  const toggle = document.getElementById('menu-toggle');
+  const menu = document.getElementById('menu');
+
+  toggle.addEventListener('click', () => {
+    menu.classList.toggle('show');
+  });
+</script>
+
+</body>
+</html>
